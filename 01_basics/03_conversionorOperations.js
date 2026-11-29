@@ -21,5 +21,33 @@ let booleanIsLoggedIn = Boolean(isLoggedIn) // convert number to boolean
 let someNumber = 12.9
 
 let stringNumber = String(someNumber) // convert number to string
-console.log(typeof stringNumber)
-console.log(stringNumber)
+// console.log(typeof stringNumber)
+// console.log(stringNumber)
+
+///////Operations//////
+let value1 = 3
+let negValue1 = -value1 // -3
+//console.log(negValue1)
+
+// console.log(3 + 2) // 5
+// console.log(3 - 2) // 1
+// console.log(3 * 2) // 6
+// console.log(3 / 2) // 1.5
+// console.log(3 % 2) // 1
+
+// console.log(1+"2")
+// console.log(1+2+"2")
+// console.log(true+true)
+
+let num1, num2, num3
+
+num1 = num2 = num3 = 2+2 // not ideal way to write code
+
+// console.log(num1)
+
+let gameCounter = 100
+++gameCounter // 101
+console.log(gameCounter)
+
+//link to study - https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Increment
+//another ecma link to study - https://tc39.es/ecma262/#sec-abstract-operations
