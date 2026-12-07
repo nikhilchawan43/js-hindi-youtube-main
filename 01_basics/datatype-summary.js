@@ -17,3 +17,17 @@
 
 //non-primitive datatypes
 // Array, Object, Function
+
+const heros = ['Ironman', 'Spiderman', 'Thor', 'Hulk'];
+let object = {
+    name: 'Tony Stark',
+    age: 45,
+    isAvenger: true
+}
+
+const myFunction = function(){
+    console.log('Hello World');
+}
+
+console.log(typeof myFunction); // object
+
