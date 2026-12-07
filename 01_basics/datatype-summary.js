@@ -18,16 +18,41 @@
 //non-primitive datatypes
 // Array, Object, Function
 
-const heros = ['Ironman', 'Spiderman', 'Thor', 'Hulk'];
-let object = {
-    name: 'Tony Stark',
-    age: 45,
-    isAvenger: true
+// const heros = ['Ironman', 'Spiderman', 'Thor', 'Hulk'];
+// let object = {
+//     name: 'Tony Stark',
+//     age: 45,
+//     isAvenger: true
+// }
+
+// const myFunction = function(){
+//     console.log('Hello World');
+// }
+
+// console.log(typeof myFunction); // object
+
+//memory types
+//stack memory - stores primitive datatypes
+//heap memory - stores non-primitive datatypes
+
+// let myName = 'Tony Stark'; // stored in stack memory
+
+// let yourName = myName; // stored in stack memory
+// yourName = 'Peter Parker'; // stored in stack memory
+
+// console.log(myName); // Tony Stark
+// console.log(yourName);
+
+let userOne = {
+    email: "nikhil@test.com",
+    upi: "nikhil@upi"
 }
 
-const myFunction = function(){
-    console.log('Hello World');
-}
+let userTwo = userOne; // stored in heap memory
 
-console.log(typeof myFunction); // object
 
+//console.log(userTwo);
+userTwo.email = "akshay@test.com"
+
+console.log(userTwo);
+console.log(userTwo);
